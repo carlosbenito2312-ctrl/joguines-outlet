@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Joguines Outlet · Granollers — Preus de bogeria fins al 5 de gener</title>
+<meta name="description" content="Outlet temporal de joguines a Granollers. Centenars de joguines de primeres marques a 5, 10, 15 i 20 €. Plaça de les Olles, 14. Obert fins al 5 de gener.">
+<meta property="og:title" content="Joguines Outlet · Granollers">
+<meta property="og:description" content="Joguines de primeres marques a preus de bogeria: 5, 10, 15 i 20 €. Plaça de les Olles, 14, Granollers. Fins al 5 de gener.">
+<meta property="og:image" content="https://play-funstore.com/logo.png">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1a1526">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1a1526;
+    --cream:#fff7ec;
+    --orange:#f7a81b;
+    --pink:#e6007e;
+    --teal:#10b5a4;
+    --white:#ffffff;
+    --shadow:0 14px 30px rgba(26,21,38,.14);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Nunito',system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--cream);
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:0 20px}
+  h1,h2,.price span,.eyebrow{font-family:'Fredoka',sans-serif}
+
+  /* HERO */
+  .hero{
+    text-align:center;
+    padding:42px 0 30px;
+    position:relative;
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;z-index:-1;
+    background:
+      radial-gradient(60% 50% at 20% 0%, rgba(230,0,126,.10), transparent 70%),
+      radial-gradient(55% 45% at 90% 10%, rgba(247,168,27,.14), transparent 70%);
+  }
+  .logo{width:148px;height:148px;border-radius:50%;box-shadow:var(--shadow);display:block;margin:0 auto 18px}
+  .eyebrow{
+    display:inline-block;background:var(--pink);color:#fff;
+    font-weight:600;letter-spacing:.14em;text-transform:uppercase;
+    font-size:.74rem;padding:7px 16px;border-radius:999px;margin-bottom:16px;
+  }
+  h1{font-size:2.1rem;font-weight:700;line-height:1.08;margin-bottom:12px;letter-spacing:-.01em}
+  .hero p.sub{font-size:1.08rem;font-weight:600;color:#5b5368;max-width:30ch;margin:0 auto}
+
+  /* PRICES */
+  .prices{padding:14px 0 26px;text-align:center}
+  .prices .lead{font-family:'Fredoka';font-weight:600;font-size:1.15rem;margin-bottom:20px;color:var(--ink)}
+  .circles{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;max-width:420px;margin:0 auto}
+  .price{
+    aspect-ratio:1;border-radius:50%;display:flex;align-items:center;justify-content:center;
+    color:#fff;box-shadow:var(--shadow);position:relative;
+    animation:pop .5s cubic-bezier(.2,.8,.3,1.3) both;
+  }
+  .price span{font-size:2.4rem;font-weight:700;line-height:1}
+  .price span small{font-size:1.3rem;font-weight:600}
+  .price:nth-child(1){background:var(--orange);animation-delay:.05s}
+  .price:nth-child(2){background:var(--pink);animation-delay:.12s}
+  .price:nth-child(3){background:var(--ink);animation-delay:.19s}
+  .price:nth-child(4){background:var(--teal);animation-delay:.26s}
+  @keyframes pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
+  @media (prefers-reduced-motion:reduce){.price{animation:none}}
+
+  /* CATEGORIES */
+  .cats{background:var(--ink);color:#fff;padding:40px 0;margin-top:14px}
+  .cats h2{font-size:1.5rem;font-weight:600;text-align:center;margin-bottom:22px}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+  .chip{
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);
+    padding:9px 16px;border-radius:999px;font-weight:700;font-size:.95rem;
+  }
+  .chip.hot{background:var(--orange);border-color:var(--orange);color:var(--ink)}
+
+  /* LOCATION */
+  .loc{padding:44px 0}
+  .card{
+    background:#fff;border-radius:24px;box-shadow:var(--shadow);
+    padding:30px 26px;text-align:center;border:3px solid var(--ink);
+  }
+  .card h2{font-size:1.5rem;font-weight:600;margin-bottom:18px}
+  .row{display:flex;align-items:center;gap:12px;justify-content:center;font-size:1.15rem;font-weight:700;margin:10px 0}
+  .row .ic{font-size:1.4rem}
+  .card .addr{font-size:1.25rem}
+  .when{color:var(--pink)}
+  .cta{
+    display:inline-flex;align-items:center;gap:8px;margin-top:22px;
+    background:var(--pink);color:#fff;text-decoration:none;font-weight:800;
+    font-size:1.1rem;padding:16px 30px;border-radius:999px;box-shadow:var(--shadow);
+    transition:transform .15s ease, box-shadow .15s ease;
+  }
+  .cta:hover{transform:translateY(-2px);box-shadow:0 18px 34px rgba(230,0,126,.3)}
+  .note{margin-top:16px;font-weight:700;color:#5b5368}
+
+  /* FOOTER */
+  footer{text-align:center;padding:30px 20px 40px;color:#8a8398;font-size:.9rem;font-weight:600}
+  footer strong{color:var(--ink)}
+
+  @media (min-width:620px){
+    h1{font-size:2.7rem}
+    .circles{grid-template-columns:repeat(4,1fr);max-width:620px}
+    .price span{font-size:2.1rem}
+  }
+</style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="wrap">
+      <img class="logo" src="logo.png" alt="Joguines Outlet" width="148" height="148">
+      <span class="eyebrow">Outlet temporal · Granollers</span>
+      <h1>Joguines de primeres marques a preus de bogeria</h1>
+      <p class="sub">Regals de Nadal i Reis. Centenars de joguines. Només per temps limitat!</p>
+    </div>
+  </header>
+
+  <section class="prices">
+    <div class="wrap">
+      <p class="lead">Tot a només…</p>
+      <div class="circles">
+        <div class="price"><span>5<small>€</small></span></div>
+        <div class="price"><span>10<small>€</small></span></div>
+        <div class="price"><span>15<small>€</small></span></div>
+        <div class="price"><span>20<small>€</small></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cats">
+    <div class="wrap">
+      <h2>Què hi trobaràs?</h2>
+      <div class="chips">
+        <span class="chip hot">Nines reborn</span>
+        <span class="chip">Dinosaures</span>
+        <span class="chip">Cotxes</span>
+        <span class="chip">Barbies</span>
+        <span class="chip">Peluixos</span>
+        <span class="chip">Jocs de taula</span>
+        <span class="chip">Manualitats</span>
+        <span class="chip">Nines de princeses</span>
+        <span class="chip">Pàrquings</span>
+        <span class="chip hot">i molt més!</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="loc">
+    <div class="wrap">
+      <div class="card">
+        <h2>On som</h2>
+        <div class="row"><span class="ic">📍</span><span class="addr">Plaça de les Olles, 14 — Granollers</span></div>
+        <div class="row when"><span class="ic">🗓️</span><span>Obert fins al 5 de gener</span></div>
+        <a class="cta" href="https://maps.google.com/?q=Pla%C3%A7a+de+les+Olles,+14,+Granollers" target="_blank" rel="noopener">Com arribar-hi →</a>
+        <p class="note">Corre, que és només per temps limitat 🎄</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <strong>Joguines Outlet</strong> · Plaça de les Olles, 14 · Granollers<br>
+    Centenars de joguines de primeres marques · Nadal i Reis 2026
+  </footer>
+
+</body>
+</html>
